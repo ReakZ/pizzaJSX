@@ -1,0 +1,26 @@
+.root {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+
+  li {
+    border: 1px solid orange;
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 52px;
+    margin-right: 5px;
+    color: orange;
+  }
+  li:hover {
+    cursor: pointer;
+  }
+}
+
+:global {
+  li.page.active {
+    background-color: orange;
+    color: white;
+  }
+}
